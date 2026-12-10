@@ -3,7 +3,7 @@
 <br/>
 <br/>
 
-<img src="docs/media/logo.png" alt="WhatsApp Glass app icon" width="180" />
+<img src="https://raw.githubusercontent.com/sandip-mods/WhatsAppGlass/main/docs/media/logo.png" alt="WhatsApp Glass app icon" width="180" />
 
 # WhatsApp Glass
 
@@ -12,12 +12,12 @@
 <br/>
 
 [![Latest release](https://img.shields.io/github/v/release/sandip-mods/WhatsAppGlass?style=for-the-badge&labelColor=0d1117)](https://github.com/sandip-mods/WhatsAppGlass/releases)
-[![License](https://img.shields.io/github/license/sandip-mods/WhatsAppGlass?style=for-the-badge&labelColor=0d1117)](LICENSE)
+[![License](https://img.shields.io/github/license/sandip-mods/WhatsAppGlass?style=for-the-badge&labelColor=0d1117)](https://github.com/sandip-mods/WhatsAppGlass/blob/main/LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/sandip-mods/WhatsAppGlass/total?style=for-the-badge&labelColor=0d1117&cacheSeconds=3600)](https://github.com/sandip-mods/WhatsAppGlass/releases)
 
 <br/>
 
-[**Download**](#download) · [**Features**](#features) · [**Setup**](#setup) · [**Credits**](#credits) · [**Disclaimer**](#disclaimer)
+[**Download**](#download) Â· [**Features**](#features) Â· [**Setup**](#setup) Â· [**Credits**](#credits) Â· [**Disclaimer**](#disclaimer)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 <div align="center">
 
-<img src="docs/media/banner.png" alt="WhatsApp Glass" width="100%" />
+<img src="https://raw.githubusercontent.com/sandip-mods/WhatsAppGlass/main/docs/media/banner.png" alt="WhatsApp Glass" width="100%" />
 
 <h1><a id="features"></a>Features</h1>
 
@@ -37,15 +37,15 @@
     <td width="50%" valign="top">
 
 #### The glass
-- **Floating bar** — your chats, updates, and communities scroll under a capsule of real glass.
+- **Floating bar** â€” your chats, updates, and communities scroll under a capsule of real glass.
 - **A lens that bends light** at the edges, just like iOS 26.
-- **Light & dark themes** — matches WhatsApp's own theme automatically.
+- **Light & dark themes** â€” matches WhatsApp's own theme automatically.
 - **Shrinks while you scroll**, comes back when you scroll up.
 - **Side rail on tablets**, with its own vertical glass capsule.
 
 #### The pill
 - **Slides between tabs** with spring physics (`Chats`, `Updates`, `Communities`, `Calls`, `You`).
-- **Adaptive width** — resizes dynamically for every tab label so nothing clips.
+- **Adaptive width** â€” resizes dynamically for every tab label so nothing clips.
 - **Drag it** with your finger to switch tabs cleanly.
 - **Never freezes**, running smoothly on Android's `RenderThread`.
 
@@ -53,22 +53,22 @@
     <td width="50%" valign="top">
 
 #### The app
-- **Tune everything live** — blur, tint, lens, size, pill and more, with a live WhatsApp preview.
-- **Two styles** — HyperOS (Miuix) or Material 3 Expressive.
-- **Make it yours** — light, dark or AMOLED, wallpaper colors or your own key color.
+- **Tune everything live** â€” blur, tint, lens, size, pill and more, with a live WhatsApp preview.
+- **Two styles** â€” HyperOS (Miuix) or Material 3 Expressive.
+- **Make it yours** â€” light, dark or AMOLED, wallpaper colors or your own key color.
 - **One tap to restart WhatsApp** and sync settings via LSPosed remote preferences.
 
 #### Safe by design
-- **Only visual** — hooks system Views only; never touches your account, messages or network.
-- **If something breaks, it steps aside** — WhatsApp keeps working normally.
+- **Only visual** â€” hooks system Views only; never touches your account, messages or network.
+- **If something breaks, it steps aside** â€” WhatsApp keeps working normally.
 
     </td>
   </tr>
 </table>
 
-<img src="docs/media/pill.gif" alt="The pill sliding between WhatsApp tabs" width="32%" />
-<img src="docs/media/scroll.gif" alt="The bar shrinking on scroll inside WhatsApp" width="32%" />
-<img src="docs/media/app.gif" alt="The WhatsApp Glass companion app" width="32%" />
+<img src="https://raw.githubusercontent.com/sandip-mods/WhatsAppGlass/main/docs/media/pill.gif" alt="The pill sliding between WhatsApp tabs" width="32%" />
+<img src="https://raw.githubusercontent.com/sandip-mods/WhatsAppGlass/main/docs/media/scroll.gif" alt="The bar shrinking on scroll inside WhatsApp" width="32%" />
+<img src="https://raw.githubusercontent.com/sandip-mods/WhatsAppGlass/main/docs/media/app.gif" alt="The WhatsApp Glass companion app" width="32%" />
 
 </div>
 
@@ -105,7 +105,7 @@ That's it. You'll need **Android 13 or newer**, **root**, and **LSPosed** or **V
 
 Forked from [**InstaGlass**](https://github.com/maciasdav/InstaGlass) by [**David Macias**](https://github.com/maciasdav).
 
-[Miuix](https://github.com/compose-miuix-ui/miuix) · [KernelSU](https://github.com/tiann/KernelSU) · [LSPosed](https://github.com/JingMatrix/LSPosed) · [Kyant0/backdrop](https://github.com/Kyant0/backdrop)
+[Miuix](https://github.com/compose-miuix-ui/miuix) Â· [KernelSU](https://github.com/tiann/KernelSU) Â· [LSPosed](https://github.com/JingMatrix/LSPosed) Â· [Kyant0/backdrop](https://github.com/Kyant0/backdrop)
 
 Adapted for WhatsApp by [**Sandip Sah**](https://github.com/sandip-mods).
 
@@ -127,6 +127,6 @@ WhatsApp Glass is an independent, personal project. It is **not** associated wit
 
 <h1><a id="license"></a>License</h1>
 
-**MIT**. See [LICENSE](LICENSE). The glass shaders come from [Kyant0/backdrop](https://github.com/Kyant0/backdrop) (Apache 2.0) — see [NOTICE](NOTICE).
+**MIT**. See [LICENSE](https://github.com/sandip-mods/WhatsAppGlass/blob/main/LICENSE). The glass shaders come from [Kyant0/backdrop](https://github.com/Kyant0/backdrop) (Apache 2.0) â€” see [NOTICE](https://github.com/sandip-mods/WhatsAppGlass/blob/main/NOTICE).
 
 </div>
