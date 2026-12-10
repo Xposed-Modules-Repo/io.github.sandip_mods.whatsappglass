@@ -37,15 +37,15 @@
     <td width="50%" valign="top">
 
 #### The glass
-- **Floating bar** â€” your chats, updates, and communities scroll under a capsule of real glass.
+- **Floating bar** — your chats, updates, and communities scroll under a capsule of real glass.
 - **A lens that bends light** at the edges, just like iOS 26.
-- **Light & dark themes** â€” matches WhatsApp's own theme automatically.
+- **Light & dark themes** — matches WhatsApp's own theme automatically.
 - **Shrinks while you scroll**, comes back when you scroll up.
 - **Side rail on tablets**, with its own vertical glass capsule.
 
 #### The pill
 - **Slides between tabs** with spring physics (`Chats`, `Updates`, `Communities`, `Calls`, `You`).
-- **Adaptive width** â€” resizes dynamically for every tab label so nothing clips.
+- **Adaptive width** — resizes dynamically for every tab label so nothing clips.
 - **Drag it** with your finger to switch tabs cleanly.
 - **Never freezes**, running smoothly on Android's `RenderThread`.
 
@@ -53,14 +53,14 @@
     <td width="50%" valign="top">
 
 #### The app
-- **Tune everything live** â€” blur, tint, lens, size, pill and more, with a live WhatsApp preview.
-- **Two styles** â€” HyperOS (Miuix) or Material 3 Expressive.
-- **Make it yours** â€” light, dark or AMOLED, wallpaper colors or your own key color.
+- **Tune everything live** — blur, tint, lens, size, pill and more, with a live WhatsApp preview.
+- **Two styles** — HyperOS (Miuix) or Material 3 Expressive.
+- **Make it yours** — light, dark or AMOLED, wallpaper colors or your own key color.
 - **One tap to restart WhatsApp** and sync settings via LSPosed remote preferences.
 
 #### Safe by design
-- **Only visual** â€” hooks system Views only; never touches your account, messages or network.
-- **If something breaks, it steps aside** â€” WhatsApp keeps working normally.
+- **Only visual** — hooks system Views only; never touches your account, messages or network.
+- **If something breaks, it steps aside** — WhatsApp keeps working normally.
 
     </td>
   </tr>
