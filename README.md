@@ -17,7 +17,7 @@
 
 <br/>
 
-[**Download**](#download) Â· [**Features**](#features) Â· [**Setup**](#setup) Â· [**Credits**](#credits) Â· [**Disclaimer**](#disclaimer)
+[**Download**](#download) · [**Features**](#features) · [**Setup**](#setup) · [**Credits**](#credits) · [**Disclaimer**](#disclaimer)
 
 </div>
 
@@ -127,6 +127,6 @@ WhatsApp Glass is an independent, personal project. It is **not** associated wit
 
 <h1><a id="license"></a>License</h1>
 
-**MIT**. See [LICENSE](https://github.com/sandip-mods/WhatsAppGlass/blob/main/LICENSE). The glass shaders come from [Kyant0/backdrop](https://github.com/Kyant0/backdrop) (Apache 2.0) â€” see [NOTICE](https://github.com/sandip-mods/WhatsAppGlass/blob/main/NOTICE).
+**MIT**. See [LICENSE](https://github.com/sandip-mods/WhatsAppGlass/blob/main/LICENSE). The glass shaders come from [Kyant0/backdrop](https://github.com/Kyant0/backdrop) (Apache 2.0) — see [NOTICE](https://github.com/sandip-mods/WhatsAppGlass/blob/main/NOTICE).
 
 </div>
