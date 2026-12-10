@@ -105,11 +105,12 @@ That's it. You'll need **Android 13 or newer**, **root**, and **LSPosed** or **V
 
 Forked from [**InstaGlass**](https://github.com/maciasdav/InstaGlass) by [**David Macias**](https://github.com/maciasdav).
 
-[Miuix](https://github.com/compose-miuix-ui/miuix) Â· [KernelSU](https://github.com/tiann/KernelSU) Â· [LSPosed](https://github.com/JingMatrix/LSPosed) Â· [Kyant0/backdrop](https://github.com/Kyant0/backdrop)
+[Miuix](https://github.com/compose-miuix-ui/miuix) · [KernelSU](https://github.com/tiann/KernelSU) · [LSPosed](https://github.com/JingMatrix/LSPosed) · [Kyant0/backdrop](https://github.com/Kyant0/backdrop)
 
 Adapted for WhatsApp by [**Sandip Sah**](https://github.com/sandip-mods).
 
 </div>
+
 
 ---
 
